@@ -1,0 +1,80 @@
+[
+  {
+    "file_name": "B.Akhil-Resume...pdf",
+    "name": "Akhil Bethapudi",
+    "email": "b.akhil2209@gmail.com",
+    "phone": "916302994992",
+    "skills": [
+      "CSS",
+      "Communication",
+      "Django",
+      "Flask",
+      "Git",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "PostgreSQL",
+      "Python",
+      "SQL",
+      "Sql",
+      "Streamlit"
+    ],
+    "education": [
+      {
+        "Degree": "",
+        "Institution": "",
+        "Year": "",
+        "text": "Media Andhra Loyola college"
+      }
+    ],
+    "experience": [
+      {
+        "Title": " Developer",
+        "Company": "N/A",
+        "Dates": "N/A",
+        "Description": ""
+      }
+    ],
+    "raw_text": "Akhil Bethapudi\nb.akhil2209@gmail.com\n \n+916302994992\n \nBengaluru, Karnataka\n \nlinkedin.com/in/akhil-bethapudi-42a1682b0\n \ngithub.com/Akhil2279\n \nPROFILE\nFull Stack Developer skilled in building robust web applications using Python, JavaScript, Django, FastAPI, and SQL. Built and deployed \nmultiple real-world projects integrating RESTful APIs and UI design. Passionate about coding, solving real-time problems, and writing \nclean, maintainable code.\nSKILLS\nLanguages \u2014 Python (OOP, file handling, exception handling,Data structures), Java , JavaScript , SQL\nWeb \u2014 HTML, CSS, React.js, Streamlit , Django REST Framework, Tkinter (GUI), REST APIs, JSON\nDatabase \u2014 MySQL, SQLite, PostgreSQL\nTools \u2014 Git, GitHub, Postman, VS Code, Figma, PyCharm\nEXPERIENCE\nFreelance Backend Developer\u2013 Self-initiated project (2025)\nBuilt a backend system for a mock e-commerce platform using FastAPI and PostgreSQL.\n\u2022Developed 6+ API endpoints for authentication, product listings, and order processing.\n\u2022Validated 20+ routes using SwaggerHub and Postman, maintaining average response time under 200ms.\n\u2022Successfully integrated APIs with a Flutter frontend, ensuring full data consistency.\nPROJECTS\nHISTORICAL_TOUR_AND_TRAVEL\n\u2022 A full-stack web application built with HTML, CSS, JavaScript, Python (Django), and Database, allowing users to explore historical \ndestinations and tour packages. Showcases skills in frontend design, backend development, and database integration.\nWeather App\n\u2022Created a desktop GUI Weather App using Tkinter & OpenWeatherMap API, displaying 7+ weather metrics including temperature, \nhumidity, and sunrise/sunset for multiple cities in real time.\nBackend API Development\n\u2022Developed 10+ API routes (GET/POST) using FastAPI and PostgreSQL. Tested with SwaggerHub and Postman, achieving 100% \nresponse validation across test cases.\nEDUCATION\nBachelor of Science in Visual Communication & Electronic Media\nAndhra Loyola college\nCOURSES\nPython Developer\npyspiders\n\u2022Receiving hands-on training in Python, HTML, CSS, JavaScript, and SQL, with emphasis on backend and full-stack application \ndevelopment\n\u2022Building interactive projects using REST APIs, designing web applications with frameworks like Django and Flask, and implementing \nGUI interfaces using Tkinter\nCERTIFICATES\nWeb Development\nCompleted a Udemy course in HTML, CSS, and JavaScript, gaining essential web development skills .Built responsive, mobile-friendly \nwebsites with clean design and engaging interactive features . Ensured cross-browser compatibility and followed accessibility standards \nfor smooth, inclusive performance\nIBM: Python 101 for Data Science\nAchieved IBM\u2019s Python 101 for Data Science certification, gaining hands-on experience with Python programming, data handling, and \nanalysis. This certification strengthened my foundation in applying Python to real-world data science tasks.\nKEY ACHIEVEMENTS\n\u2022Completed a 6-month Python full stack course, delivering 4+ complete applications.\n\u2022Published public GitHub repositories with 200+ commits and organized documentation.\n\u2022Tested APIs under 20+ scenarios with real-time validation and proper status codes.\n\u2022Designed cross-device UI layouts ensuring consistent performance on desktop and mobile.\n2020 \u2013 2023\nAndhra Pradesh\n",
+    "cleaned_text": "Akhil Bethapudi b.akhil2209@gmail.com 916302994992 Bengaluru, Karnataka linkedin.com/in/akhilbethapudi42a1682b0 github.com/Akhil2279 PROFILE Full Stack Developer skilled in building robust web applications using Python, JavaScript, Django, FastAPI, and SQL. Built and deployed multiple realworld projects integrating RESTful APIs and UI design. Passionate about coding, solving realtime problems, and writing clean, maintainable code. SKILLS Languages  Python (OOP, file handling, exception handling,Data structures), Java , JavaScript , SQL Web  HTML, CSS, React.js, Streamlit , Django REST Framework, Tkinter (GUI), REST APIs, JSON Database  MySQL, SQLite, PostgreSQL Tools  Git, GitHub, Postman, VS Code, Figma, PyCharm EXPERIENCE Freelance Backend Developer Selfinitiated project (2025) Built a backend system for a mock ecommerce platform using FastAPI and PostgreSQL. Developed 6 API endpoints for authentication, product listings, and order processing. Validated 20 routes using SwaggerHub and Postman, maintaining average response time under 200ms. Successfully integrated APIs with a Flutter frontend, ensuring full data consistency. PROJECTS HISTORICALTOURANDTRAVEL A fullstack web application built with HTML, CSS, JavaScript, Python (Django), and Database, allowing users to explore historical destinations and tour packages. Showcases skills in frontend design, backend development, and database integration. Weather App Created a desktop GUI Weather App using Tkinter  OpenWeatherMap API, displaying 7 weather metrics including temperature, humidity, and sunrise/sunset for multiple cities in real time. Backend API Development Developed 10 API routes (GET/POST) using FastAPI and PostgreSQL. Tested with SwaggerHub and Postman, achieving 100 response validation across test cases. EDUCATION Bachelor of Science in Visual Communication  Electronic Media Andhra Loyola college COURSES Python Developer pyspiders Receiving handson training in Python, HTML, CSS, JavaScript, and SQL, with emphasis on backend and fullstack application development Building interactive projects using REST APIs, designing web applications with frameworks like Django and Flask, and implementing GUI interfaces using Tkinter CERTIFICATES Web Development Completed a Udemy course in HTML, CSS, and JavaScript, gaining essential web development skills .Built responsive, mobilefriendly websites with clean design and engaging interactive features . Ensured crossbrowser compatibility and followed accessibility standards for smooth, inclusive performance IBM Python 101 for Data Science Achieved IBMs Python 101 for Data Science certification, gaining handson experience with Python programming, data handling, and analysis. This certification strengthened my foundation in applying Python to realworld data science tasks. KEY ACHIEVEMENTS Completed a 6month Python full stack course, delivering 4 complete applications. Published public GitHub repositories with 200 commits and organized documentation. Tested APIs under 20 scenarios with realtime validation and proper status codes. Designed crossdevice UI layouts ensuring consistent performance on desktop and mobile. 2020  2023 Andhra Pradesh",
+    "total_experience_years": null
+  },
+  {
+    "file_name": "shridhar_pandey_resume-1_compressed.pdf",
+    "name": "Core Java",
+    "email": "pandeyshreedhar21@gmail.com",
+    "phone": "919506513359",
+    "skills": [
+      "Agile",
+      "CSS",
+      "Django",
+      "Git",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Machine Learning",
+      "PostgreSQL",
+      "Python",
+      "SQL",
+      "Sql"
+    ],
+    "education": [],
+    "experience": [
+      {
+        "Title": " Software Engineer",
+        "Company": "N/A",
+        "Dates": "N/A",
+        "Description": ""
+      },
+      {
+        "Title": " Analyst",
+        "Company": "N/A",
+        "Dates": "N/A",
+        "Description": ""
+      }
+    ],
+    "raw_text": "SHRIDHAR PANDEY\n   SOFTWARE ENGINEEER\n+91-9506513359  |  pandeyshreedhar21@gmail.com  | Github  | LinkedIn\nPROFILE\nSoftware Engineer  with expertise in Core Java, OOP, JDBC,and backend development.I very interseted in  learning and exploring new technologies .\nTECHNICAL SKILLS\nProgramming: Java (OOP, JDBC, Swing, Servlets, Spring basics), Python, C++.\nWeb Development: HTML, CSS, JavaScript, Bootstrap, Django,.\nSDLC : Agile Methodology,Spiral Methodology,Prototype Methodology\nDatabases: MySQL,SQL, PostgreSQL \u2013able to optimize queries by up to 30% in projects.\nProblem-Solving: Solved DSA problems across arrays, trees, and dynamic programming, opps concepts\nAI & Cloud: IBM Watsonx.ai, Agentic AI, Machine Learning, NLP, IBM Cloud, LLM, RAG Lab.\nIBE Knowledge: VS code, Intellij IDEA, Eclipse, Git.\nEDUCATION\nSchool Of Management Sciences ,Varanasi, India\nBachelor of Science in Computer Applications (8.38 CGPA)   \n2022 \u2013 2025\n\uf0b7\nAccomplished 40+ credits in Data Structures, Software Engineering, and Database Management.\nCERTIFICATIONS\n\uf0b7\nAccenture Nordics - Software Engineering (Forage) - July 2025 (Link)\n\uf0b7\nTata - Cybersecurity Analyst (Forage) - July 2025 (Link)\n\uf0b7\nGoogle Tools of Trade:Linux and SQL on Coursera -july 2025 (Link)\n\uf0b7\nJava Training on EduPyramids - Apr 2024 (Link)\nINTERNSHIP EXPERIENCE\nIBM SkillBuild at Edunet Foundation\nVIRTUAL\nAI & CLOUD TECHNOLOGIES \uf301\n                   15 July 2025 \u2013 15 Aug 2025\n\uf0b7\nExplored modern AI concepts including agentic AI, machine learning, NLP, and chatbots.\n\uf0b7\nImplemented and tested 3+ AI applications using RAGLab to strengthen model accuracy.\n\uf0b7\nCollaborated on a group project applying AI tools to address a real-world problem.\nPROJECTS\nBanking Application (ATM Simulator System)\n          May 2025 \u2013 Aug 2025\n\uf0b7\nBuilt a standalone banking application (ATM simulator system) using Java, Swing, and JDBC, implementing five core transactions: cash\ndeposit, cash withdrawal, balance inquiry, mini statement, and PIN change.\n\uf0b7\nDesigned and integrated secure authentication and account management features, ensuring reliable transaction processing and persistent\ndata storage in a relational database.\n\uf0b7\nApplied object-oriented programming principles to build a scalable and maintainable application and independently managed the complete\nsoftware development lifecycle, from design to deployment.\nAgentic AI Health Symptom Checker\nAug 2025\n\uf0b7\nCreated an AI health assistant that interacts with users to understand symptoms and provide advice based on WHO and CDC sources.\n\uf0b7\nUtilized IBM Watsonx.ai, Granite LLM, and Prompt Lab to deploy a no-code, cloud-hosted assistant.\n\uf0b7\nFacilitated 50+ users through step-by-step symptom checks, achieving a 90% usability satisfaction score.\nHistorical Tour and Travel\nCreated a secure Django-based travel booking system with PostgreSQL.\nApplied authentication and admin-controlled bookings to protect user data.\nEnhanced data privacy while integrating transport and trip management features.\nKEY ACHIEVEMENTS\nKnitting Websites through Advanced Web Technologies, strengthening secure full-stack web development\nPython Programming Workshop, enhancing coding and problem-solving expertise\nLoan Prediction Model with Machine Learning Workshop, applying ML techniques to real datasets.\n",
+    "cleaned_text": "SHRIDHAR PANDEY SOFTWARE ENGINEEER 919506513359  pandeyshreedhar21@gmail.com  Github  LinkedIn PROFILE Software Engineer with expertise in Core Java, OOP, JDBC,and backend development.I very interseted in learning and exploring new technologies . TECHNICAL SKILLS Programming Java (OOP, JDBC, Swing, Servlets, Spring basics), Python, C. Web Development HTML, CSS, JavaScript, Bootstrap, Django,. SDLC  Agile Methodology,Spiral Methodology,Prototype Methodology Databases MySQL,SQL, PostgreSQL able to optimize queries by up to 30 in projects. ProblemSolving Solved DSA problems across arrays, trees, and dynamic programming, opps concepts AI  Cloud IBM Watsonx.ai, Agentic AI, Machine Learning, NLP, IBM Cloud, LLM, RAG Lab. IBE Knowledge VS code, Intellij IDEA, Eclipse, Git. EDUCATION School Of Management Sciences ,Varanasi, India Bachelor of Science in Computer Applications (8.38 CGPA) 2022  2025  Accomplished 40 credits in Data Structures, Software Engineering, and Database Management. CERTIFICATIONS  Accenture Nordics Software Engineering (Forage) July 2025 (Link)  Tata Cybersecurity Analyst (Forage) July 2025 (Link)  Google Tools of TradeLinux and SQL on Coursera july 2025 (Link)  Java Training on EduPyramids Apr 2024 (Link) INTERNSHIP EXPERIENCE IBM SkillBuild at Edunet Foundation VIRTUAL AI  CLOUD TECHNOLOGIES  15 July 2025  15 Aug 2025  Explored modern AI concepts including agentic AI, machine learning, NLP, and chatbots.  Implemented and tested 3 AI applications using RAGLab to strengthen model accuracy.  Collaborated on a group project applying AI tools to address a realworld problem. PROJECTS Banking Application (ATM Simulator System) May 2025  Aug 2025  Built a standalone banking application (ATM simulator system) using Java, Swing, and JDBC, implementing five core transactions cash deposit, cash withdrawal, balance inquiry, mini statement, and PIN change.  Designed and integrated secure authentication and account management features, ensuring reliable transaction processing and persistent data storage in a relational database.  Applied objectoriented programming principles to build a scalable and maintainable application and independently managed the complete software development lifecycle, from design to deployment. Agentic AI Health Symptom Checker Aug 2025  Created an AI health assistant that interacts with users to understand symptoms and provide advice based on WHO and CDC sources.  Utilized IBM Watsonx.ai, Granite LLM, and Prompt Lab to deploy a nocode, cloudhosted assistant.  Facilitated 50 users through stepbystep symptom checks, achieving a 90 usability satisfaction score. Historical Tour and Travel Created a secure Djangobased travel booking system with PostgreSQL. Applied authentication and admincontrolled bookings to protect user data. Enhanced data privacy while integrating transport and trip management features. KEY ACHIEVEMENTS Knitting Websites through Advanced Web Technologies, strengthening secure fullstack web development Python Programming Workshop, enhancing coding and problemsolving expertise Loan Prediction Model with Machine Learning Workshop, applying ML techniques to real datasets.",
+    "total_experience_years": null
+  }
+]

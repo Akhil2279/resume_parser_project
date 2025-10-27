@@ -1,0 +1,123 @@
+#  Smart Resume Parser
+
+## Project Overview
+
+This project implements a "Smart Resume Parser" designed to automatically extract structured information from resumes provided in PDF or DOCX format. Utilizing Python libraries such as `PyMuPDF`, `python-docx`, `spaCy`, and `Streamlit`, it identifies key details like contact information, skills, education, and work experience, presenting them in an organized, easily consumable format.
+
+The primary goal is to streamline the process of gathering essential candidate data from resumes, which can be invaluable for recruitment, HR systems, or personal portfolio management.
+
+## Features
+
+*   **Multi-format Support:** Parses resumes from both PDF (`.pdf`) and DOCX (`.docx`) file formats.
+*   **Text Extraction:** Efficiently extracts raw text content from documents.
+*   **Text Preprocessing:** Cleans and normalizes extracted text to improve parsing accuracy.
+*   **Key Information Extraction:**
+    *   **Contact Details:** Extracts Name, Email, Phone Number, and URLs (e.g., LinkedIn, personal website).
+    *   **Skills:** Identifies programming languages, web technologies, databases, cloud platforms, data science tools, and more based on a predefined keyword list.
+    *   **Education:** Parses academic degrees, institutions, and graduation years.
+    *   **Experience:** Extracts job titles, companies, and employment durations.
+*   **Structured Output:** Presents parsed data in a clear, organized JSON format.
+*   **Interactive Web UI:** A user-friendly interface built with Streamlit allows for easy resume uploads and immediate viewing of extracted data.
+*   **Downloadable Results:** Users can download the structured output as a JSON or CSV file.
+
+## Technologies Used
+
+*   **Python 3.x:** The core programming language.
+*   **Streamlit:** For creating the interactive web application interface.
+*   **PyMuPDF (fitz):** For extracting text from PDF documents.
+*   **python-docx:** For extracting text from DOCX documents.
+*   **spaCy:** A powerful NLP library used for Named Entity Recognition (NER) to assist in identifying names and organizations (like universities).
+*   **`re` (Regular Expressions):** Extensively used for pattern matching to extract specific entities (e.g., emails, phone numbers, date formats, section headings).
+*   **Pandas:** For handling and displaying tabular data (e.g., for CSV export).
+*   **JSON:** For structured data output.
+
+## Setup and Installation
+
+Follow these steps to set up and run the project locally:
+
+1.  **Clone the Repository:**
+    ```bash
+    git clone https://github.com/your-username/smart-resume-parser.git
+    cd smart-resume-parser
+    ```
+    *(Remember to replace `your-username` with your actual GitHub username.)*
+
+2.  **Create a Virtual Environment (Recommended):**
+    ```bash
+    python -m venv venv
+    ```
+
+3.  **Activate the Virtual Environment:**
+    *   **Windows:**
+        ```bash
+        .\venv\Scripts\activate
+        ```
+    *   **macOS/Linux:**
+        ```bash
+        source venv/bin/activate
+        ```
+
+4.  **Download SpaCy Language Model:**
+    The project uses a small English language model for `spaCy`. Download it using:
+    ```bash
+    python -m spacy download en_core_web_sm
+    ```
+
+## How to Run
+
+1.  **Ensure you have completed the Setup and Installation steps.**
+2.  **Navigate to the project directory** in your activated virtual environment.
+3.  **Run the Streamlit application:**
+    ```bash
+    streamlit run parser_app.py
+    ```
+4.  Your default web browser should automatically open to `http://localhost:8501`, displaying the Smart Resume Parser application.
+
+## Usage
+
+1.  **Upload a Resume:** On the web interface, click the "Browse files" button and select a PDF or DOCX resume file from your local machine.
+2.  **View Results:** The application will process the resume and display the extracted Name, Contact Information, Skills, Education, and Experience directly on the page.
+3.  **Explore Structured Output:** You can toggle between "JSON" and "Table" view for the full structured output.
+4.  **Download Data:** Use the "Download JSON" or "Download CSV" buttons to save the parsed information to your computer.
+
+## Deliverables (as per Project Guidelines)
+
+*   **Codebase:** All Python scripts and associated files are available in this repository.
+*   **UI app:** The interactive Streamlit application accessible via `streamlit run app.py`.
+*   **5 Test Resumes:** (Please add your test resume files here or mention where they can be found in the repo, e.g., in a `output/` folder if you decide to include them.)
+*   **Output Files:** Sample JSON/CSV output generated from the test resumes can be found [output](data/output) or generated upon running the app.
+
+## Future Improvements
+
+*   **Enhanced Regex and Custom NER:** Improve the accuracy of education and experience extraction by developing more robust regular expressions and potentially training a custom spaCy Named Entity Recognition (NER) model tailored for resume entities (e.g., `JOB_TITLE`, `COMPANY`, `DEGREE`, `UNIVERSITY`, `DATE_RANGE`).
+*   **Section-based Parsing:** Implement a preliminary step to reliably identify and segment resume sections (e.g., "Summary", "Experience", "Education", "Skills") before applying extraction logic to each section.
+*   **Expanded Skill Ontology:** Broaden the `SKILL_KEYWORDS` dictionary to cover a wider array of technical and soft skills, possibly incorporating external skill taxonomies.
+*   **Role-Specific Extraction:** Add functionality to extract specific details relevant to certain job roles (e.g., programming languages for a developer, methodologies for a project manager).
+*   **Resume Scoring/Ranking:** Integrate a scoring mechanism based on job description matching.
+*   **Better Error Handling and Logging:** Implement more detailed error messages and logging for easier debugging.
+*   **Containerization (Docker):** Provide a Dockerfile for easy deployment and reproducible environments.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+*(MIT License
+
+Copyright (c) [2025] [AKhilBethapudi]
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.)*

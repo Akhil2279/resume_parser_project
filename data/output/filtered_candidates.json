@@ -1,0 +1,32 @@
+[
+  {
+    "file_name": "Jane Smith.docx",
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "phone": "N/A",
+    "skills": [
+      "Excel",
+      "Leadership",
+      "Project Management"
+    ],
+    "education": [
+      {
+        "Degree": "",
+        "Institution": "",
+        "Year": "",
+        "text": "Harvard University"
+      }
+    ],
+    "experience": [
+      {
+        "Title": " Manager",
+        "Company": "N/A",
+        "Dates": "N/A",
+        "Description": ""
+      }
+    ],
+    "raw_text": "Jane Smith\njane@example.com\n\nSkills\n- Project Management\n- Excel, PowerPoint\n- Leadership\n\nEducation\nMaster's in Business Administration, Harvard University, 2019\n\nProfessional Experience\nManager, ABC Inc., 2020-2023\nLed team of 10 in marketing campaigns.\n",
+    "cleaned_text": "Jane Smith jane@example.com Skills Project Management Excel, PowerPoint Leadership Education Masters in Business Administration, Harvard University, 2019 Professional Experience Manager, ABC Inc., 20202023 Led team of 10 in marketing campaigns.",
+    "total_experience_years": null
+  }
+]
